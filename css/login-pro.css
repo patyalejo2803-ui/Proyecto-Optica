@@ -146,6 +146,7 @@ body {
   .login-branding { flex: 0 0 auto; padding: 28px 20px; }
   .login-branding__eye { width: 80px; margin-bottom: 10px; }
   .login-branding__title { font-size: 1.5rem; }
+
   .login-branding__slogan { margin-bottom: 14px; }
   .login-branding__list { display: none; }
   .login-form-side { padding: 24px 16px 40px; }
